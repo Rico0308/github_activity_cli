@@ -11,6 +11,28 @@ Project idea: [GitHub User Activity](https://roadmap.sh/projects/github-user-act
 - Clear error messages for unknown users, rate limits, and network failures.
 - No third-party dependencies: standard library only.
 
+## Installation (local)
+
+Requires [uv](https://docs.astral.sh/uv/).
+
+```bash
+git clone <repository-url>
+cd github_activity_cli
+
+# install the CLI globally, so `github-activity` is available in your shell
+uv tool install .
+```
+
+After every code change, reinstall to pick up the latest version:
+
+```bash
+uv tool install --reinstall .
+```
+
+No third-party dependencies are downloaded: the project uses only the standard library.
+
+> Note: this requires a `pyproject.toml` with a console script entry point (`github-activity`), which is part of the implementation and does not exist yet.
+
 ## Usage
 
 ```bash

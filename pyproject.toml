@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-activity-cli"
+version = "0.1.0"
+description = "Command-line tool to view GitHub user activity."
+requires-python = ">=3.9"
+
+[project.scripts]
+github-activity = "github_activity_cli.cli:main"
